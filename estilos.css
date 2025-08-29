@@ -1,0 +1,43 @@
+.contenedor{
+    width: 800px;
+    margin: 0 auto;
+    margin-top: 50px;
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    background-color: rgb(136, 103, 189);
+    box-shadow: 10px 10px 10px 10px rgba(99, 79, 133, 0.712);
+}
+
+.titulo{
+    text-align: center;
+    font-weight: bold;
+        color: rgb(196, 190, 245);
+}
+
+.parrafo{
+    font-weight: bold;
+    color: rgb(196, 190, 245);
+}
+
+.pregunta{
+    border-radius: 12px;
+    background-color: rgb(197, 161, 255);
+    padding: 20px;
+    
+}
+
+.radio{
+cursor: pointer;
+}
+
+.texto{
+color: rgb(196, 190, 245);
+}
+
+.centro{
+    text-align: center;
+}
